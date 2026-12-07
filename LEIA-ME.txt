@@ -1,0 +1,7 @@
+ANÁLISE EXPLORATÓRIA DE VENDAS DE SUPERMERCADO
+
+Arquivos: base_original_supermercado.csv, analise_exploratoria_supermercado.ipynb, relatorio_analise_supermercado.pdf e gráficos PNG.
+
+Execução: pip install pandas numpy matplotlib scipy jupyter. Abra o notebook no Google Colab ou VS Code e execute as células em ordem.
+
+Base fictícia para fins didáticos.
